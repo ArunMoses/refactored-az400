@@ -1,4 +1,4 @@
-## REFACTORED - AZ-400 Course 
+## REFACTORED - AZ-400 Course Maintenance
 
 This repo contains the sample code and artifacts used in the AZ400 course.
 
